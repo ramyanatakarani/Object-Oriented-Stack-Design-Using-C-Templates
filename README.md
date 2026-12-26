@@ -230,34 +230,6 @@ It performs the following tasks:
 | Compiler | GCC / G++ |
 | Development Environment | Linux / Ubuntu |
 
-## ▶️ Compilation and Execution
-
-**Step 1: Clone the repository**
-
-```bash
-git clone <your-repository-url>
-```
-
-**Step 2: Navigate to the project directory**
-
-```bash
-cd Object-Oriented-Stack-Design
-```
-
-**Step 3: Compile the application**
-
-```bash
-g++ main.cpp -o stack
-```
-
-**Step 4: Execute the application**
-
-```bash
-./stack
-```
-
-**Important:** Since `header.h` includes `stack.cpp`, compile only `main.cpp`. There is no need to compile `stack.cpp` separately.
-
 ## 🎯 What I Learned
 
 By developing this project, I gained practical experience in:
